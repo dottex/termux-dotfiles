@@ -40,6 +40,7 @@ fi
 
 # Never touch ~/.todo: it is managed by Stow from this repository.
 if [ ! -e "$HOME/.todo/config" ]; then
+    # shellcheck disable=SC2088
     log "~/.todo/config not found. From the repo root run: stow -t ~ todo.txt-cli"
 fi
 
